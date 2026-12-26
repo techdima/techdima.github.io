@@ -175,6 +175,7 @@ a.chip:hover { background: #fff; color: var(--ink); }
 .mail { display: block; width: 100%; margin-top: clamp(16px, 2vw, 32px); font: var(--heavy) var(--t2)/1.1 var(--display); font-stretch: 68%; text-decoration: none; transition: color 0.25s; }
 .mail:hover { color: var(--blue); }
 .contact__row { display: flex; flex-wrap: wrap; gap: 14px 16px; align-items: center; margin-top: clamp(20px, 2.4vw, 34px); }
+.contact__row span { display: flex; gap: 20px; }      /* the two links stay side by side */
 .btn { font: 600 var(--small)/1.2 var(--text); color: var(--paper); background: var(--ink); border: 0; border-radius: 99px; padding: 0.7em 1.25em 0.72em; cursor: pointer; transition: background-color 0.2s; }
 a.btn { text-decoration: none; }
 .btn:hover { background: var(--blue); color: var(--paper); }
