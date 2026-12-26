@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=430d1cf2">
+<link rel="stylesheet" href="../assets/site.css?v=b59ca5f3">
 </head>
 <body>
 <header class="wrap case-top">
@@ -46,13 +46,64 @@
     <div><p class="part__first">I made the robot an employee.</p><p>In a business phone system, calls go to people and teams. So the robot joined the staff list like anyone else. Where a person has an extension, the robot has a SIP URI: an address for calls that looks like an email address.</p><p>From then on, any call flow can pass it a call, and the company keeps its number, its menus and its team.</p></div>
   </section>
 
-  <div class="shots shots--wide shots--pair">
-    <figure data-shot="voice-agents/01-robot-employee" data-alt="A window called Add an employee. The AI employee is first in the staff list, above five people, and its number is a SIP address"><figcaption>The robot in the staff list, next to its human colleagues</figcaption></figure>
-    <figure data-shot="voice-agents/02-connection" data-alt="AI employee settings: the platform, the number, the server, a username and a password, then a choice of voice or text"><figcaption>Its line: pick a platform, copy the details across</figcaption></figure>
+  <section class="part">
+    <h2>The setup</h2>
+    <div><p class="part__first">Hiring the robot takes five steps.</p><p>There’s no new part of the product to learn. Click through it the way a client would, or jump to any step.</p></div>
+  </section>
+
+  <div class="hire" role="group" aria-label="Adding the robot to the team, step by step">
+    <div class="hire__side">
+      <ol>
+        <li><button type="button" data-go="0" aria-current="step"><b>Say hello</b><span>The news meets people on the home page. Close it, and a banner keeps it within reach.</span></button></li>
+        <li><button type="button" data-go="1"><b>Pick a platform</b><span>The robots sit in the same catalogue as every other integration. Pick the one you like.</span></button></li>
+        <li><button type="button" data-go="2"><b>Connect the line</b><span>Every platform asks for different details. You see only the ones it needs, and copy each with a click.</span></button></li>
+        <li><button type="button" data-go="3"><b>Meet the colleague</b><span>Save, and the robot is on the staff list, next to its human colleagues.</span></button></li>
+        <li><button type="button" data-go="4"><b>Give it a call</b><span>The robot is on the same list as everyone else. Try Anna, then try the robot.</span></button></li>
+      </ol>
+      <p class="hire__now" aria-live="polite"></p>
+      <div class="hire__go"><button class="btn btn--line" type="button" data-back>Back</button><button class="btn" type="button" data-next>Next</button></div>
+    </div>
+    <div class="desk">
+      <div class="desk__nav"><button type="button" data-go="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8.500a1 1 0 0 1-1 1h-4.500v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>Home</button><button type="button" data-go="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3.500a6 6 0 0 1-12 0zM12 17.500V21"/></svg>Integrations</button><button type="button" data-go="3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.500" r="3.500"/><path d="M2.500 20c.6-4 3-6 6.500-6s5.900 2 6.500 6M16 5.300a3.500 3.500 0 0 1 0 6.400M18 14.600c2 .8 3.200 2.600 3.500 5.400"/></svg>Employees</button><button type="button" data-go="4"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><circle cx="18" cy="12" r="2.500"/><path d="M6 8v8M6 12h9.500"/></svg>Call flows</button></div>
+      <div class="desk__main">
+        <section class="screen on" tabindex="-1" aria-label="Home page">
+          <div class="offer" hidden><div><b>Meet your new AI employee</b><button type="button" class="do" data-go="1">Add to the team</button></div></div>
+          <h3>Home</h3>
+          <ul class="tiles"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 3.500h3l1.500 4.300-2 1.500a12 12 0 0 0 5.700 5.700l1.500-2 4.300 1.500v3a2 2 0 0 1-2.200 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><b>Calls</b><span>Who called, and who answered</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10.500L6 20v-4H4z"/></svg><b>Chats</b><span>Messages from every channel</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><circle cx="18" cy="12" r="2.500"/><path d="M6 8v8M6 12h9.500"/></svg><b>Call flows</b><span>Where each call goes</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.500" r="3.500"/><path d="M2.500 20c.6-4 3-6 6.500-6s5.900 2 6.500 6M16 5.300a3.500 3.500 0 0 1 0 6.400M18 14.600c2 .8 3.200 2.600 3.500 5.400"/></svg><b>Employees</b><span>People and departments</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8.500 16v-4M13 16V8M17.500 16v-6"/></svg><b>Reports</b><span>What the calls add up to</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3.500a6 6 0 0 1-12 0zM12 17.500V21"/></svg><b>Integrations</b><span>The tools you already have</span></li></ul>
+          <div class="veil"><div class="hello"><img src="../assets/shots/voice-agents/new-colleague.webp" width="1158" height="577" alt="A call centre agent and a robot side by side, both in headsets"><h4>Meet your new AI employee</h4><p>It talks to customers in calls and chats, so your team can take on more.</p><div class="acts"><button type="button" class="do hot" data-go="1">Add to the team</button><button type="button" class="dont" data-later>Later</button></div></div></div>
+        </section>
+        <section class="screen" tabindex="-1" aria-label="Integrations">
+          <h3>Integrations</h3>
+          <h4>Voice AI</h4>
+          <ul class="plats"><li><button type="button" data-platform-pick="ElevenLabs"><i class="mark mark--elevenlabs"><svg viewBox="0 0 24 24"><path d="M7.500 5h3v14h-3zM13.500 5h3v14h-3z" fill="currentColor"/></svg></i><b>ElevenLabs<small>One address for everybody</small></b></button></li><li><button type="button" data-platform-pick="Vapi"><i class="mark mark--vapi"><svg viewBox="0 0 24 24"><path d="M3 7c2.800.5 4 2.800 5.200 5.400C9.800 10 14.200 10 15.800 12.400 17 9.800 18.200 7.500 21 7c-1.600 4.200-3 8.300-5.200 11-1.200-3.300-6.400-3.300-7.600 0C6 15.300 4.600 11.200 3 7z" fill="currentColor"/></svg></i><b>Vapi<small>The address comes last</small></b></button></li><li><button type="button" data-platform-pick="Retell"><i class="mark mark--retell"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.9" fill="currentColor"/><circle cx="17.3" cy="6.7" r="1.9" fill="currentColor"/><circle cx="19.5" cy="12" r="1.9" fill="currentColor"/><circle cx="17.3" cy="17.3" r="1.9" fill="currentColor"/><circle cx="12" cy="19.5" r="1.9" fill="currentColor"/><circle cx="6.7" cy="17.3" r="1.9" fill="currentColor"/><circle cx="4.5" cy="12" r="1.9" fill="currentColor"/><circle cx="6.7" cy="6.7" r="1.9" fill="currentColor"/></svg></i><b>Retell<small>One form, two agents</small></b></button></li><li><button type="button" data-platform-pick="Autocalls"><i class="mark mark--autocalls"><svg viewBox="0 0 24 24"><path d="M6.500 3.500h3l1.500 4.300-2 1.500a12 12 0 0 0 5.700 5.700l1.500-2 4.300 1.500v3a2 2 0 0 1-2.200 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z" fill="currentColor"/></svg></i><b>Autocalls<small>Both sides check</small></b></button></li></ul>
+          <h4>Everything else</h4>
+          <ul class="others"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.500" r="3.500"/><path d="M2.500 20c.6-4 3-6 6.500-6s5.900 2 6.500 6M16 5.300a3.500 3.500 0 0 1 0 6.400M18 14.600c2 .8 3.200 2.600 3.500 5.400"/></svg><b>CRM</b></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8.500 16v-4M13 16V8M17.500 16v-6"/></svg><b>Analytics</b></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 6h17v12h-17zM3.500 7l8.500 6.500L20.500 7"/></svg><b>Email</b></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10.500L6 20v-4H4z"/></svg><b>Messengers</b></li></ul>
+        </section>
+        <section class="screen" tabindex="-1" aria-label="New AI employee">
+          <h3>New AI employee</h3>
+          <div class="link">
+            <div class="card"><h4>Copy these into <span data-p>ElevenLabs</span></h4><ul class="copy"></ul></div>
+            <div class="card badge"><i class="face face--bot"></i><b>AI employee</b><dl><div><dt>Platform</dt><dd data-p>ElevenLabs</dd></div><div><dt>Talks by</dt><dd>Voice</dd></div><div><dt data-how>Its address</dt><dd data-sip></dd></div></dl><button type="button" class="do hot" data-go="3">Save</button></div>
+          </div>
+        </section>
+        <section class="screen" tabindex="-1" aria-label="Employees">
+          <h3>Employees</h3>
+          <ul class="staff"><li class="is-new"><i class="face face--bot"></i><b>AI employee <em>New</em></b><span data-sip></span><button type="button" class="do hot" data-go="4">Give it calls</button></li><li><i class="face" style="--c:#F6D9C9">AM</i><b>Anna Miller</b><span>Extension 2345</span></li><li><i class="face" style="--c:#CFE6D8">OH</i><b>Omar Haddad</b><span>Extension 3456</span></li><li><i class="face" style="--c:#D3DFF8">JC</i><b>James Cole</b><span>Extension 4567</span></li><li><i class="face" style="--c:#F4D5E2">SR</i><b>Sofia Rossi</b><span>Extension 5678</span></li><li><i class="face" style="--c:#ECE3C4">DN</i><b>Daniel Novak</b><span>Extension 6789</span></li></ul>
+        </section>
+        <section class="screen" tabindex="-1" aria-label="Call flow">
+          <h3>Call flow</h3>
+          <div class="route">
+            <ol><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 3.500h3l1.500 4.300-2 1.500a12 12 0 0 0 5.700 5.700l1.500-2 4.300 1.500v3a2 2 0 0 1-2.200 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><b>A customer calls</b><span>The company’s usual number</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5.300l3.500 2"/></svg><b>Working hours</b><span>Open now</span></li><li class="ends"><i class="face face--none">?</i><b data-name>Who answers?</b><span data-at>Pick from the list</span></li></ol>
+            <div class="card"><h4>Pick an employee</h4><ul class="picks"><li><button type="button" class="hot" data-who="AI employee"><i class="face face--bot"></i><b>AI employee</b></button></li><li><button type="button" data-who="Anna Miller" data-at="Extension 2345"><i class="face" style="--c:#F6D9C9">AM</i><b>Anna Miller</b></button></li><li><button type="button" data-who="Omar Haddad" data-at="Extension 3456"><i class="face" style="--c:#CFE6D8">OH</i><b>Omar Haddad</b></button></li><li><button type="button" data-who="James Cole" data-at="Extension 4567"><i class="face" style="--c:#D3DFF8">JC</i><b>James Cole</b></button></li></ul></div>
+          </div>
+          <p class="live" aria-live="polite"><i></i><span><b>A customer is calling.</b> Who should answer?</span></p>
+        </section>
+      </div>
+    </div>
   </div>
 
   <section class="part">
-    <h2>One call, end to end</h2>
+    <h2 id="one-call">One call, end to end</h2>
     <div><p class="part__first">Switch the platform. Only the address at the end changes.</p><p>SIP (Session Initiation Protocol) is how phone systems set up a call over the internet. The sound travels beside it as RTP, a stream of small audio packets.</p></div>
   </section>
 
@@ -108,6 +159,7 @@
 </main>
 <script src="../assets/type.js?v=d89dbe6a"></script>
 <script src="../assets/shots.js?v=6fb97c47"></script>
-<script src="../assets/voice.js?v=20f6f575"></script>
+<script src="../assets/hire.js?v=b0657dd7"></script>
+<script src="../assets/voice.js?v=8b5c97e7"></script>
 </body>
 </html>

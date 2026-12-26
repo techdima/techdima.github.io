@@ -16,6 +16,7 @@
     b.addEventListener('click', () => {
       if (b.getAttribute('aria-pressed') === 'true') return;
       buttons.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      dispatchEvent(new CustomEvent('platform', { detail: title }));      // the setup above follows
       address.classList.add('swap'); clearTimeout(timer);
       timer = setTimeout(() => {
         name.textContent = title;
@@ -26,4 +27,5 @@
     return b;
   });
   pick.append(...buttons);
+  addEventListener('platform', e => buttons.find(b => b.textContent === e.detail)?.click());
 })();
