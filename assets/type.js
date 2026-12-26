@@ -166,7 +166,7 @@
   /* On a slow connection the page starts in a fallback face, whose letters have other widths.
      When the real one arrives, forget those and measure again. */
   const face = document.fonts && document.fonts.load
-    ? document.fonts.load('800 40px "Anybody"', 'Dmitrii').then(got => {
+    ? document.fonts.load('800 40px ' + getComputedStyle(document.documentElement).getPropertyValue('--display').split(',')[0], 'Dmitrii').then(got => {
         if (!got.length) return;                         // blocked or offline: stay with the fallback
         arrived = true; table.clear(); all.forEach(w => w.size());
       }).catch(() => {})
