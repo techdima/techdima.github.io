@@ -4,7 +4,7 @@ that changes when the file does, so nobody sees a new page with old styles."""
 import hashlib, pathlib, re
 
 root = pathlib.Path(__file__).resolve().parent.parent
-link = re.compile(r'((?:href|src)=")([^"?#:]+\.(?:css|js)|[^"?#:]*play/[^"?#:]+\.html)(?:\?v=\w+)?((?:#[^"]*)?")')
+link = re.compile(r'((?:href|src)=")([^"?#:]+\.(?:css|js|pdf)|[^"?#:]*play/[^"?#:]+\.html)(?:\?v=\w+)?((?:#[^"]*)?")')
 
 def stamp(page):
     def add(m):

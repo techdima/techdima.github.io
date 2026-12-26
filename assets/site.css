@@ -174,9 +174,10 @@ a.chip:hover { background: #fff; color: var(--ink); }
 /* ── Contact ── */
 .mail { display: block; width: 100%; margin-top: clamp(16px, 2vw, 32px); font: var(--heavy) var(--t2)/1.1 var(--display); font-stretch: 68%; text-decoration: none; transition: color 0.25s; }
 .mail:hover { color: var(--blue); }
-.contact__row { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; margin-top: clamp(20px, 2.4vw, 34px); }
+.contact__row { display: flex; flex-wrap: wrap; gap: 14px 16px; align-items: center; margin-top: clamp(20px, 2.4vw, 34px); }
 .btn { font: 600 var(--small)/1.2 var(--text); color: var(--paper); background: var(--ink); border: 0; border-radius: 99px; padding: 0.7em 1.25em 0.72em; cursor: pointer; transition: background-color 0.2s; }
-.btn:hover { background: var(--blue); }
+a.btn { text-decoration: none; }
+.btn:hover { background: var(--blue); color: var(--paper); }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; margin-top: clamp(56px, 7vw, 108px); padding-block: 18px 30px; border-top: 1px solid var(--line); color: var(--mute); font-size: var(--small); }
 
 /* ── Case pages ── */
