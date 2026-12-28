@@ -26,7 +26,7 @@
     for (const a of n.attributes) {
       if (a.name.startsWith('hint-')) continue;
       const v = prep(a.value);
-      if (/^on[a-z]/.test(a.name)) on.push([a.name === 'onchange' ? 'input' : a.name.slice(2), v]); else attrs.push([a.name, v]);
+      if (/^on[a-z]/.test(a.name)) on.push([a.name === 'onchange' ? 'input' : a.name.slice(2), v]); else attrs.push([a.name.startsWith('sc-camel-') ? a.name.slice(9).replace(/-(.)/g, (m, c) => c.toUpperCase()) : a.name, v]);
     }
     const flow = tag === 'sc-if' || tag === 'sc-for';
     return { tag, svg: n.namespaceURI === SVG, kids, attrs, on, flow, node: n, as: n.getAttribute('as'), still: !flow && !on.length && attrs.every(a => typeof a[1] === 'string') && kids.every(k => k.still) };
