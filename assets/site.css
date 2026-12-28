@@ -412,7 +412,8 @@ a.btn { text-decoration: none; }
 .reach .is-goal i { background: var(--ink); }
 .reach .is-other i { background: #A9ACB2; }
 .reach .is-loss i { background: #D9482B; }
-.gains--said { margin-block: clamp(24px, 2.6vw, 40px); }
+.gains--said { display: flex; flex-wrap: wrap; margin-block: clamp(24px, 2.6vw, 40px); }
+.gains--said > div { flex: 1 1 150px; }      /* equal columns, but never narrower than the number inside */
 /* ── Consent app: the prototype fills the panel, and one bar is one recording ── */
 .demo { margin-top: clamp(40px, 5vw, 76px); padding-top: clamp(22px, 2.4vw, 34px); border-top: 1px solid var(--line); }
 .demo__top { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 14px 40px; align-items: end; }
@@ -803,7 +804,7 @@ code i { font-style: normal; color: var(--blue); }
   .facts { display: grid; gap: 0; }
   .facts div { display: grid; grid-template-columns: 6.2em minmax(0, 1fr); align-items: baseline; padding-block: 8px 9px; border-top: 1px solid var(--line); }
   .facts div:last-child { border-bottom: 1px solid var(--line); }
-  .gains { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 20px; }
+  .gains { display: grid; grid-template-columns: repeat(2, minmax(min-content, 1fr)); gap: 26px 20px; }
   .gains > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .gains > div:last-child:nth-child(odd) dt { max-width: none; }
   .gains--top { margin-top: 28px; padding-top: 0; border: 0; }
